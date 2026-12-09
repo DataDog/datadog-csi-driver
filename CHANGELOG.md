@@ -7,7 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.6.4] - 2026-11-16
+## [1.6.6] - 2026-12-09
+
+### Security
+
+- Refreshed the final-stage Alpine image packages to pick up OpenSSL `libcrypto3` 3.5.10-r0 or newer, remediating CVE-2026-121482 (excessive CPU usage when verifying crafted CMS or PKCS#7 messages with CRL checking enabled).
+
+## [1.6.5] - 2026-11-16
 
 ### Security
 
@@ -178,7 +184,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Prometheus metrics endpoint for basic telemetry
 - Multi-architecture Docker image support (linux/amd64, linux/arm64)
 
-[Unreleased]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.5...HEAD
+[Unreleased]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.6...HEAD
+[1.6.6]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.5...v1.6.6
 [1.6.5]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.4...v1.6.5
 [1.6.4]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.3...v1.6.4
 [1.6.3]: https://github.com/DataDog/datadog-csi-driver/compare/v1.6.2...v1.6.3
