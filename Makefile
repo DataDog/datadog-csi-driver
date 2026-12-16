@@ -56,6 +56,7 @@ docker-buildx-ci:
 	  --build-arg LDFLAGS="-X 'main.Version=$(CI_COMMIT_TAG)'" \
 	  --platform=linux/arm64,linux/amd64 \
 	  --label target=build \
+	  $(if $(METADATA_FILE),--metadata-file "$(METADATA_FILE)") \
 	  --push \
 	  --tag ${IMG} ${RELEASE_IMAGE_TAG}
 
